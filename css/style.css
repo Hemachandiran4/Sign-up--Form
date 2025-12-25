@@ -1,0 +1,65 @@
+body{
+    background:url(/image/wallhaven-pkp57p.jpg);
+    color: white;
+    /* text-transform: capitalize; */
+}
+.regform{
+    width: 500px;
+    margin: 250px auto;
+    padding: 10px 20px  30px;
+    font-size: 20px;
+    text-transform: capitalize ;
+    background-color: rgb(0, 0, 0,.4);
+    border-radius: 8px;
+}
+.regform h3{
+    text-align: center;
+    color: rgba(109, 219, 140, 0.5);
+    font-size: 30px;
+}
+.regform label{
+    display:block;
+}
+.ratio{
+    display: inline-flex;
+    accent-color:  rgb(1, 135, 1);
+    transform: scale(1);
+    -ms-transform: scale(1);
+    -webkit-transform: scale(1);
+}
+
+/* .regform .textlabel{
+dispaly:block; */
+.input input{
+    width: 100%;
+    font-size: 1.5em;
+    border: 1px solid blueviolet;
+    border-radius: 7px;
+    box-shadow: 10px;
+    padding: 8px 10px;
+    box-sizing: border-box;
+    margin: 5px 10px 8px;
+
+}
+input:focus{
+    background-color: rgb(187, 186, 186);
+}
+.btw{
+    text-align: center;
+}
+button{
+    background-color: darkgray;
+    font-size: 15px;
+    border-radius: 5px;
+    color:black;
+    margin-top:20px ;
+    padding: 6px 8px;
+    border: 1px solid rgb(179, 229, 104);
+    box-shadow: 20px;
+}
+h5{
+    text-align: center;
+    text-transform:inherit;
+    color: rgba(255,255,255,.5);
+
+}
